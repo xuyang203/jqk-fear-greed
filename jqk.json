@@ -1,24 +1,24 @@
 {
   "main": {
-    "value": 22,
+    "value": 30,
     "status": "恐惧",
-    "date": "2026-11-27"
+    "date": "2026-11-30"
   },
   "components": [
     {
       "id": 1,
       "name": "指数波动",
       "full": "指数波动：50ETF期权波动率",
-      "value": 18.76,
+      "value": 16.9,
       "unit": "%",
-      "status": "较高",
+      "status": "中立",
       "color": "#1890FF"
     },
     {
       "id": 2,
       "name": "避险天堂",
       "full": "避险天堂：股债回报差",
-      "value": 1.8621151999999999,
+      "value": 2.333687,
       "unit": "%",
       "status": "较高",
       "color": "#1890FF"
@@ -27,39 +27,39 @@
       "id": 3,
       "name": "杠杆水平",
       "full": "杠杆水平：融资买入占比",
-      "value": 4.995346392,
+      "value": 7.904390384,
       "unit": "%",
-      "status": "极低",
+      "status": "较低",
       "color": "#1890FF"
     },
     {
       "id": 4,
       "name": "升贴水率",
       "full": "升贴水率：沪深300股指期货升贴水",
-      "value": -14.1491781,
+      "value": -14.0729048,
       "unit": "%",
-      "status": "较高",
+      "status": "较低",
       "color": "#1890FF"
     },
     {
       "id": 5,
       "name": "北上资金",
       "full": "北上资金：陆股通累计买入净额",
-      "value": 2001906.179288,
+      "value": 2326572.396737,
       "unit": "亿",
-      "status": "较高",
+      "status": "极高",
       "color": "#1890FF"
     },
     {
       "id": 6,
       "name": "股价强度",
       "full": "股价强度：创新高个股数量占比",
-      "value": 0.1433435,
+      "value": 0.48378429999999994,
       "unit": "%",
-      "status": "极低",
+      "status": "较低",
       "color": "#1890FF"
     }
   ],
-  "updatedAt": "2026-11-29T21:07:47.644Z",
+  "updatedAt": "2026-12-01T03:30:18.012Z",
   "source": "jiucaishuo kjtl"
 }
